@@ -8,7 +8,7 @@ python-multipart==0.0.6
 
 # LLM Libraries
 ollama==0.1.6
-llama-cpp-python==0.2.32
+llama-cpp-python==0.2.72
 transformers==4.36.2
 torch==2.1.2
 accelerate==0.25.0
